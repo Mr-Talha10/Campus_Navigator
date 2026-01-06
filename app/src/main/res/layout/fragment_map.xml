@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tvMapTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Campus Map"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:gravity="center"
+        android:paddingTop="24dp"
+        android:paddingBottom="4dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Instruction Hint -->
+    <TextView
+        android:id="@+id/tvMapHint"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Zoom and tap on a building to explore"
+        android:textSize="13sp"
+        android:textColor="#777777"
+        android:gravity="center"
+        android:paddingBottom="12dp"
+        app:layout_constraintTop_toBottomOf="@id/tvMapTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Map -->
+    <com.github.chrisbanes.photoview.PhotoView
+        android:id="@+id/mapViewCampus"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:src="@drawable/map_arid"
+        android:scaleType="centerInside"
+        android:background="#F5F5F5"
+        app:layout_constraintTop_toBottomOf="@id/tvMapHint"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

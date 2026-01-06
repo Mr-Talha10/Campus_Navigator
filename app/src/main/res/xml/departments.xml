@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<departments>
+
+    <!-- Faculty of Crop & Food Sciences / FC&FS -->
+    <department>
+        <name>Agronomy</name>
+        <faculty>Faculty of Crop &amp; Food Sciences</faculty>
+        <description>Crop production, field crops and management for rain-fed agriculture.</description>
+    </department>
+
+    <department>
+        <name>Plant Breeding &amp; Genetics</name>
+        <faculty>Faculty of Crop &amp; Food Sciences</faculty>
+        <description>Plant improvement, genetics and breeding programmes.</description>
+    </department>
+
+    <department>
+        <name>Plant Pathology</name>
+        <faculty>Faculty of Crop &amp; Food Sciences</faculty>
+        <description>Disease diagnosis, management and plant health research.</description>
+    </department>
+
+    <department>
+        <name>Entomology</name>
+        <faculty>Faculty of Crop &amp; Food Sciences</faculty>
+        <description>Insect pests, integrated pest management and entomological research.</description>
+    </department>
+
+    <department>
+        <name>Horticulture</name>
+        <faculty>Faculty of Crop &amp; Food Sciences</faculty>
+        <description>Fruit, vegetable and ornamental crop production and postharvest work.</description>
+    </department>
+
+    <department>
+        <name>Agricultural Extension</name>
+        <faculty>Faculty of Crop &amp; Food Sciences</faculty>
+        <description>Extension methods, rural development and farmer education.</description>
+    </department>
+
+    <department>
+        <name>Forestry &amp; Range Management</name>
+        <faculty>Faculty of Crop &amp; Food Sciences</faculty>
+        <description>Forest management, range ecology and conservation in arid zones.</description>
+    </department>
+
+    <!-- Institute of Food & Nutritional Sciences (IFNS) -->
+    <department>
+        <name>Food Technology</name>
+        <faculty>Institute of Food &amp; Nutritional Sciences</faculty>
+        <description>Food processing, preservation and technology development.</description>
+    </department>
+
+    <department>
+        <name>Human Nutrition &amp; Dietetics</name>
+        <faculty>Institute of Food &amp; Nutritional Sciences</faculty>
+        <description>Nutrition science, dietetics and public health nutrition.</description>
+    </department>
+
+    <department>
+        <name>Food Safety &amp; Quality Management</name>
+        <faculty>Institute of Food &amp; Nutritional Sciences</faculty>
+        <description>Food safety systems, quality control and standards.</description>
+    </department>
+
+    <!-- Faculty of Veterinary & Animal Sciences -->
+    <department>
+        <name>Veterinary Biomedical Sciences</name>
+        <faculty>Faculty of Veterinary &amp; Animal Sciences</faculty>
+        <description>Basic veterinary sciences and biomedical research.</description>
+    </department>
+
+    <department>
+        <name>Parasitology &amp; Microbiology</name>
+        <faculty>Faculty of Veterinary &amp; Animal Sciences</faculty>
+        <description>Parasite biology, pathogens and diagnostic microbiology for animals.</description>
+    </department>
+
+    <department>
+        <name>Clinical Studies</name>
+        <faculty>Faculty of Veterinary &amp; Animal Sciences</faculty>
+        <description>Animal clinical practice, therapeutics and veterinary medicine.</description>
+    </department>
+
+    <department>
+        <name>Veterinary Pathology</name>
+        <faculty>Faculty of Veterinary &amp; Animal Sciences</faculty>
+        <description>Pathology, disease investigation and histopathology for animals.</description>
+    </department>
+
+    <department>
+        <name>Poultry Science</name>
+        <faculty>Faculty of Veterinary &amp; Animal Sciences</faculty>
+        <description>Poultry production, management and health (where offered within FV&amp; AS).</description>
+    </department>
+
+    <!-- Faculty of Sciences -->
+    <department>
+        <name>Botany</name>
+        <faculty>Faculty of Sciences</faculty>
+        <description>Plant biology, taxonomy and ecology.</description>
+    </department>
+
+    <department>
+        <name>Zoology</name>
+        <faculty>Faculty of Sciences</faculty>
+        <description>Animal biology, wildlife and fisheries studies.</description>
+    </department>
+
+    <department>
+        <name>Biology</name>
+        <faculty>Faculty of Sciences</faculty>
+        <description>General biological sciences and laboratory-based teaching.</description>
+    </department>
+
+    <department>
+        <name>Wildlife &amp; Fisheries</name>
+        <faculty>Faculty of Sciences</faculty>
+        <description>Wildlife management, fisheries and conservation biology.</description>
+    </department>
+
+    <department>
+        <name>Statistics</name>
+        <faculty>Faculty of Sciences</faculty>
+        <description>Statistics and applied data analysis.</description>
+    </department>
+
+    <department>
+        <name>Mathematics</name>
+        <faculty>Faculty of Sciences</faculty>
+        <description>Pure and applied mathematics teaching and research.</description>
+    </department>
+
+    <department>
+        <name>Chemistry</name>
+        <faculty>Faculty of Sciences</faculty>
+        <description>Chemical sciences and analytical laboratories.</description>
+    </department>
+
+    <department>
+        <name>Physics</name>
+        <faculty>Faculty of Sciences</faculty>
+        <description>Physics teaching, labs and research.</description>
+    </department>
+
+    <department>
+        <name>Eastern Medicine</name>
+        <faculty>Faculty of Sciences</faculty>
+        <description>Traditional medicine studies (offered in some science faculties).</description>
+    </department>
+
+    <!-- Faculty of Agricultural Engineering & Technology -->
+    <department>
+        <name>Agricultural Engineering</name>
+        <faculty>Faculty of Agricultural Engineering &amp; Technology</faculty>
+        <description>Agricultural machinery, irrigation, and farm structures engineering.</description>
+    </department>
+
+    <department>
+        <name>Soil &amp; Environmental Sciences</name>
+        <faculty>Institute of Soil &amp; Environmental Sciences</faculty>
+        <description>Soil science, environmental management and land use studies.</description>
+    </department>
+
+    <department>
+        <name>Geo-informatics &amp; Earth Observation</name>
+        <faculty>Institute of Geo-informatics and Earth Observation</faculty>
+        <description>Remote sensing, GIS and earth observation for agriculture.</description>
+    </department>
+
+    <!-- University Institutes -->
+    <department>
+        <name>Computer Science (UIIT)</name>
+        <faculty>University Institute of Information Technology</faculty>
+        <description>Computer science, software engineering and IT programmes.</description>
+    </department>
+
+    <department>
+        <name>Management Sciences (UIMS)</name>
+        <faculty>University Institute of Management Sciences</faculty>
+        <description>Business, management and finance programmes.</description>
+    </department>
+
+    <department>
+        <name>Biochemistry &amp; Biotechnology (UIBB)</name>
+        <faculty>University Institute of Biochemistry &amp; Biotechnology</faculty>
+        <description>Biotech and biochemistry research and teaching.</description>
+    </department>
+
+    <department>
+        <name>Education &amp; Research (IER)</name>
+        <faculty>Institute of Education &amp; Research</faculty>
+        <description>Teacher education and educational research programmes.</description>
+    </department>
+
+    <!-- Faculty of Social Sciences / FSS -->
+    <department>
+        <name>Economics</name>
+        <faculty>Faculty of Social Sciences</faculty>
+        <description>Economics teaching and research.</description>
+    </department>
+
+    <department>
+        <name>Sociology</name>
+        <faculty>Faculty of Social Sciences</faculty>
+        <description>Sociology and social studies.</description>
+    </department>
+
+    <department>
+        <name>Humanities</name>
+        <faculty>Faculty of Social Sciences</faculty>
+        <description>Language, literature and humanities subjects.</description>
+    </department>
+
+    <department>
+        <name>Education</name>
+        <faculty>Faculty of Social Sciences</faculty>
+        <description>Education programmes and pedagogy.</description>
+    </department>
+
+    <department>
+        <name>Anthropology</name>
+        <faculty>Faculty of Social Sciences</faculty>
+        <description>Anthropological research and cultural studies.</description>
+    </department>
+
+</departments>
